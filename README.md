@@ -63,24 +63,33 @@ We get, CF = (1.59*103*10-7) / 15.9*103
  
 **INTEGRATOR:**
   **CIRCUIT DIAGRAM**
+<img width="1600" height="1200" alt="WhatsApp Image 2026-12-08 at 3 40 25 PM" src="https://github.com/user-attachments/assets/fd929555-0df5-402d-b1fb-38fe23af9edc" />
 
 
   **MODEL GRAPH:**
+<img width="1600" height="830" alt="WhatsApp Image 2026-12-08 at 3 40 45 PM" src="https://github.com/user-attachments/assets/d5c28a6e-c8f5-4725-9303-287bf3f9ded3" />
+<img width="1600" height="1310" alt="WhatsApp Image 2026-12-08 at 3 41 07 PM" src="https://github.com/user-attachments/assets/37ed001a-54b8-4c43-859e-4dc92e928089" />
+<img width="1180" height="1600" alt="WhatsApp Image 2026-12-08 at 3 41 31 PM" src="https://github.com/user-attachments/assets/3853b6f6-61ae-41e7-b35c-888c98e3fcf7" />
 
 
   **TABULATION:**
- 
+ <img width="1600" height="816" alt="WhatsApp Image 2026-12-08 at 3 41 52 PM" src="https://github.com/user-attachments/assets/98ab51bb-f554-412f-bf42-d5633208f1cd" />
+
 
 **MODEL CALCULATION:**
 
 **DIFFERENTIATOR:**
   **CIRCUIT DIAGRAM**
+<img width="1600" height="1189" alt="WhatsApp Image 2026-12-08 at 3 42 52 PM" src="https://github.com/user-attachments/assets/28899cfc-c43a-4dbb-a6e3-2aef895fb947" />
 
 
   **MODEL GRAPH:**
+<img width="1466" height="1600" alt="WhatsApp Image 2026-12-08 at 3 44 37 PM" src="https://github.com/user-attachments/assets/214c7047-c467-42c8-8139-9df5337efb6b" />
+<img width="1199" height="1600" alt="WhatsApp Image 2026-12-08 at 3 45 46 PM" src="https://github.com/user-attachments/assets/55ee9768-de7c-4f4d-8e34-1154b222980b" />
 
 
   **TABULATION:**
+<img width="1600" height="655" alt="WhatsApp Image 2026-12-08 at 3 43 44 PM" src="https://github.com/user-attachments/assets/08155a6c-e757-47bb-b672-ee57ebc16d82" />
 
  
 
@@ -95,7 +104,15 @@ We get, CF = (1.59*103*10-7) / 15.9*103
  
   **LT SPICE**
   **CIRCUIT and Waveform**
-  
+  <img width="692" height="636" alt="image" src="https://github.com/user-attachments/assets/9b8a3f21-c446-4fc5-b97b-37ccea2886c8" />
+
+<img width="903" height="1151" alt="image" src="https://github.com/user-attachments/assets/4cccb651-6ffd-47c8-a648-907868aa0f81" />
+
+<img width="915" height="1167" alt="image" src="https://github.com/user-attachments/assets/92f3c580-ac9f-4e11-b2da-76033905ab78" />
+
+### Differentiator
+
+<img width="465" height="617" alt="WhatsApp Image 2026-12-07 at 2 24 44 PM" src="https://github.com/user-attachments/assets/4fc6e8c5-1146-4f44-a37a-a40a57c97916" />
 
 **RESULT:**
 Thus the Integrator and Differentiator are designed and simulated performance was successfully tested using op-amp IC 741 and LT SPICE.
